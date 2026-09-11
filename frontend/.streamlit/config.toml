@@ -1,0 +1,11 @@
+# Pins the app to light mode regardless of the browser/OS dark-mode
+# preference. Without this, Streamlit's native widgets (text_input,
+# text_area, file_uploader, radio, selectbox) and even plain st.markdown
+# text render with dark-theme colors, which is invisible or badly
+# contrasted against this app's light custom card backgrounds.
+[theme]
+base = "light"
+primaryColor = "#0E7C86"
+backgroundColor = "#F7FAFA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#12242B"

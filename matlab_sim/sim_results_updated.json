@@ -1,0 +1,6 @@
+{
+  "throughput_per_hour": 49,
+  "mean_screening_wait_min": 6.15,
+  "urgent_pct": 15.2,
+  "num_doctors": 2
+}

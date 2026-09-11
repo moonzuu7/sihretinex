@@ -1,0 +1,1 @@
+{"target_annual_patients":100000,"station_patients_per_hour":12,"station_sim_hours":8,"operating_days_per_year":300,"station_annual_capacity":28800,"stations_needed":4,"doctors_per_station":[1,2,3],"doctors_needed_total":[4,8,12]}
